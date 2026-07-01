@@ -1,0 +1,159 @@
+{
+  "name": "Hover Text Link",
+  "slug": "hovertext-link",
+  "version": 1,
+  "description": "A list of inline links with an animated underline-fill on hover \u2014 the text gets a coloured wipe that grows from left.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "link",
+    "hover",
+    "underline",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/hovertext-link.png",
+  "install": {
+    "package": "@crazygl/hero-hovertext-link"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "intro",
+            "label": "Intro text",
+            "type": "textarea",
+            "default": "We design,"
+          },
+          {
+            "id": "link1Label",
+            "label": "Link 1",
+            "type": "text",
+            "default": "build"
+          },
+          {
+            "id": "link1Url",
+            "label": "Link 1 URL",
+            "type": "text",
+            "default": "#build"
+          },
+          {
+            "id": "mid",
+            "label": "Between text",
+            "type": "text",
+            "default": ", and"
+          },
+          {
+            "id": "link2Label",
+            "label": "Link 2",
+            "type": "text",
+            "default": "ship"
+          },
+          {
+            "id": "link2Url",
+            "label": "Link 2 URL",
+            "type": "text",
+            "default": "#ship"
+          },
+          {
+            "id": "outro",
+            "label": "Outro",
+            "type": "text",
+            "default": "products that earn trust."
+          }
+        ]
+      },
+      {
+        "label": "Style",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "linkColor",
+            "label": "Link colour",
+            "type": "color",
+            "default": "#ffd86b"
+          },
+          {
+            "id": "hoverFill",
+            "label": "Hover fill colour",
+            "type": "color",
+            "default": "#5b8def"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 56,
+            "min": 18,
+            "max": 140,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 600,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}
